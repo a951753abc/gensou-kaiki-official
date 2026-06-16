@@ -27,6 +27,19 @@ const CHARACTERS = [
     ],
   },
   {
+    id: "mikoto",
+    name: "神坂命",
+    kana: "かみさか・みこと／KAMISAKA MIKOTO",
+    tagline: "帶著刀的女性",
+    watermark: "命",
+    accent: "#46628a",
+    intro: "沉默寡言，對陌生人戒心極強；她似乎正在尋找某個人，也在等待「■■■■■■■■■■」開啟。",
+    voices: [
+      { file: "01", jp: "......みこと。", zh: "" },
+      { file: "04", jp: "村正……抜刀！", zh: "" },
+    ],
+  },
+  {
     id: "kirigiri",
     name: "老師",
     kana: "SENSEI",
